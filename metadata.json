@@ -1,0 +1,7 @@
+{
+  "name": "Storybook Stylizer",
+  "description": "Transform your photos into classic hand-drawn storybook illustrations with bold outlines and earthy tones using Gemini 2.5 Flash Image.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
